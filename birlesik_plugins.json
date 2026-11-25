@@ -176,14 +176,14 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Dizilla.cs3",
         "status": 1,
-        "version": 96,
+        "version": 97,
         "name": "Dizilla[feroxx]",
         "internalName": "Dizilla[feroxx]",
         "authors": [
             "keyiflerolsun"
         ],
-        "description": "[21.11.2026] Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
-        "fileSize": 33636,
+        "description": "[25.11.2026] Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
+        "fileSize": 35951,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -191,7 +191,7 @@
         ],
         "iconUrl": "https://dizilla.now/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-05f50e35e51680e01578e12a9af849adc5a47e98da6443d03dad192523e989ed",
+        "fileHash": "sha256-f8f10c2c83bc35165840e78fcf9541867008192c6a3d6729dc20a947cd29861d",
         "kaynak": "feroxx"
     },
     {
@@ -218,15 +218,15 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
         "status": 1,
-        "version": 125,
+        "version": 126,
         "name": "DiziPal[feroxx]",
         "internalName": "DiziPal[feroxx]",
         "authors": [
             "keyiflerolsun",
             "muratcesmecioglu"
         ],
-        "description": "[22.11.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
-        "fileSize": 39927,
+        "description": "[25.11.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
+        "fileSize": 39931,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -235,7 +235,7 @@
         ],
         "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
         "apiVersion": 1,
-        "fileHash": "sha256-20325878b508629277eafd542da3b4579c3efb2c321ef86f09d268c75a21bc09",
+        "fileHash": "sha256-59bf2d046613b1b95fa908dfa3192d613a6fcc99249a9e33e1012e7a399635aa",
         "kaynak": "feroxx"
     },
     {
@@ -639,15 +639,15 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Sinewix.cs3",
         "status": 1,
-        "version": 4,
+        "version": 5,
         "name": "Sinewix[feroxx]",
         "internalName": "Sinewix[feroxx]",
         "authors": [
             "patr0n",
             "keyiflerolsun"
         ],
-        "description": "[07.11.2026] Sinewix | Ücretsiz Film - Dizi - Anime İzleme Uygulaması",
-        "fileSize": 26760,
+        "description": "[25.11.2026] Sinewix | Ücretsiz Film - Dizi - Anime İzleme Uygulaması",
+        "fileSize": 26761,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -657,7 +657,7 @@
         ],
         "iconUrl": "https://play-lh.googleusercontent.com/brwGNmr7IjA_MKk_TTPs0va10hdKE_bD_a1lnKoiMuCayW98EHpRv55edA6aEoJlmwfX",
         "apiVersion": 1,
-        "fileHash": "sha256-104fcceef435c42394007414644620fb7f9b2296443d20a420b2ffe552e01b22",
+        "fileHash": "sha256-83ed3793c81af8134bcec0c64be06a426165fda459e8d91db8fd0505e37a3696",
         "kaynak": "feroxx"
     },
     {
