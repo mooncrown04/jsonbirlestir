@@ -176,14 +176,14 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Dizilla.cs3",
         "status": 1,
-        "version": 99,
+        "version": 100,
         "name": "Dizilla[feroxx]",
         "internalName": "Dizilla[feroxx]",
         "authors": [
             "keyiflerolsun"
         ],
-        "description": "[05.12.2026] Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
-        "fileSize": 36211,
+        "description": "[12.12.2026] Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
+        "fileSize": 44448,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -191,7 +191,7 @@
         ],
         "iconUrl": "https://dizilla.now/favicon.ico",
         "apiVersion": 1,
-        "fileHash": "sha256-d52666911cce358f5c1278c13262f76911c6585ca76b885739a0ef1d6ba7da06",
+        "fileHash": "sha256-8c6dc593cde0ead736ced3c8c7ae81d980f52d8ad426d50545a6dd46b48652ba",
         "kaynak": "feroxx"
     },
     {
@@ -218,15 +218,15 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
         "status": 1,
-        "version": 130,
+        "version": 132,
         "name": "DiziPal[feroxx]",
         "internalName": "DiziPal[feroxx]",
         "authors": [
             "keyiflerolsun",
             "muratcesmecioglu"
         ],
-        "description": "[11.12.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
-        "fileSize": 39934,
+        "description": "[12.12.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
+        "fileSize": 41400,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -235,21 +235,21 @@
         ],
         "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
         "apiVersion": 1,
-        "fileHash": "sha256-154e42547b423fb3d29ac927f015ace396810657add77d2c4203a9bedd8de100",
+        "fileHash": "sha256-0ff70749b054fdf40e76bd65fe5859c0cdf18a3ab1f5ed7c92a35c390597ef70",
         "kaynak": "feroxx"
     },
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPalOriginal.cs3",
         "status": 1,
-        "version": 117,
+        "version": 118,
         "name": "DiziPalOriginal[feroxx]",
         "internalName": "DiziPalOriginal[feroxx]",
         "authors": [
             "keyiflerolsun",
             "muratcesmecioglu"
         ],
-        "description": "[21.11.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
-        "fileSize": 44410,
+        "description": "[12.12.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
+        "fileSize": 46784,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -258,7 +258,7 @@
         ],
         "iconUrl": "https://chessplyimages.cfd/uploads/site/favicon-32x32.png",
         "apiVersion": 1,
-        "fileHash": "sha256-a0c38e71692f4c8d016816162594c63fd8986b455963df783908a9563a71b8e4",
+        "fileHash": "sha256-faa77d3eb220830710226352ef6d5fdb0d723fa7cd9b7f006fc70c149695d84c",
         "kaynak": "feroxx"
     },
     {
@@ -393,15 +393,15 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/HDFilmCehennemi.cs3",
         "status": 1,
-        "version": 59,
+        "version": 61,
         "name": "HDFilmCehennemi[feroxx]",
         "internalName": "HDFilmCehennemi[feroxx]",
         "authors": [
             "hexated",
             "keyiflerolsun"
         ],
-        "description": "[21.11.2026] Türkiye'nin en hızlı hd film izleme sitesi",
-        "fileSize": 142050,
+        "description": "[12.12.2026] Türkiye'nin en hızlı hd film izleme sitesi",
+        "fileSize": 142024,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -410,7 +410,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-681ebb4b439f980a8d92195684bd00ba9326e4ba4de82b0860d9435be72ec69f",
+        "fileHash": "sha256-5ed706eea6b1cb2f539fb83f6bb8b136040e947c1177a3ffbc0bb832b4eaf352",
         "kaynak": "feroxx"
     },
     {
@@ -552,14 +552,14 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/SelcukFlix.cs3",
         "status": 1,
-        "version": 5,
+        "version": 6,
         "name": "SelcukFlix[feroxx]",
         "internalName": "SelcukFlix[feroxx]",
         "authors": [
             "patr0n"
         ],
-        "description": "[21.11.2026] SelcukFlix eklentisi.",
-        "fileSize": 35262,
+        "description": "[12.12.2026] SelcukFlix eklentisi.",
+        "fileSize": 54691,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -568,7 +568,7 @@
         ],
         "iconUrl": "https://selcukflix.co/assets/favicon/favicon-32x32.png",
         "apiVersion": 1,
-        "fileHash": "sha256-04a3e4a60a6b14b19b3e6a548aa12a83d64515edd031892212b2434b2c836eb2",
+        "fileHash": "sha256-e6dfc007606bdd3aa65089b55665a0e22b092b7f105a344fd2aba031abda594b",
         "kaynak": "feroxx"
     },
     {
