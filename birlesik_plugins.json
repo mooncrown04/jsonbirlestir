@@ -218,15 +218,15 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
         "status": 1,
-        "version": 135,
+        "version": 136,
         "name": "DiziPal[feroxx]",
         "internalName": "DiziPal[feroxx]",
         "authors": [
             "keyiflerolsun",
             "muratcesmecioglu"
         ],
-        "description": "[17.12.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
-        "fileSize": 41403,
+        "description": "[20.12.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
+        "fileSize": 41401,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -235,7 +235,7 @@
         ],
         "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
         "apiVersion": 1,
-        "fileHash": "sha256-b4fbb1f805c431d28e6b64858d19ea14ac8cb3e0855db70c9e7a68b2e4f76dd5",
+        "fileHash": "sha256-39ac8f967c881433d6e1addca5b60367e3ed065c07c24bbe5209a033aa0e6f23",
         "kaynak": "feroxx"
     },
     {
@@ -393,15 +393,15 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/HDFilmCehennemi.cs3",
         "status": 1,
-        "version": 62,
+        "version": 63,
         "name": "HDFilmCehennemi[feroxx]",
         "internalName": "HDFilmCehennemi[feroxx]",
         "authors": [
             "hexated",
             "keyiflerolsun"
         ],
-        "description": "[19.12.2026] Türkiye'nin en hızlı hd film izleme sitesi",
-        "fileSize": 142028,
+        "description": "[20.12.2026] Türkiye'nin en hızlı hd film izleme sitesi",
+        "fileSize": 142026,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -410,7 +410,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-0ad9998e091c658319a5834c8d826aba92503f42e5b38eb72db6f127fad52b90",
+        "fileHash": "sha256-e81cb2527870d8c9c9c7010dcb82fec7b4758a736d94b89e879082c07334f030",
         "kaynak": "feroxx"
     },
     {
