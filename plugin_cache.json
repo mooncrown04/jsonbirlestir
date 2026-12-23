@@ -218,15 +218,15 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
         "status": 1,
-        "version": 137,
+        "version": 138,
         "name": "DiziPal[feroxx]",
         "internalName": "DiziPal[feroxx]",
         "authors": [
             "keyiflerolsun",
             "muratcesmecioglu"
         ],
-        "description": "[22.12.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
-        "fileSize": 41401,
+        "description": "[23.12.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
+        "fileSize": 41404,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -235,7 +235,7 @@
         ],
         "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
         "apiVersion": 1,
-        "fileHash": "sha256-8599cf00e32a7bc16adf292911941607a8ae3e3bf98dcba98a84438d9fd11574",
+        "fileHash": "sha256-2f70a2d5f589a8d612f60ef9e3c391eaeedaaf243dc97536ead9a29bafd00904",
         "kaynak": "feroxx"
     },
     {
