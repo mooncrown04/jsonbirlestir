@@ -218,15 +218,15 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
         "status": 1,
-        "version": 140,
+        "version": 141,
         "name": "DiziPal[feroxx]",
         "internalName": "DiziPal[feroxx]",
         "authors": [
             "keyiflerolsun",
             "muratcesmecioglu"
         ],
-        "description": "[27.12.2026] en yeni dizileri güvenli ve hızlı şekilde sunar.",
-        "fileSize": 41404,
+        "description": "[02.01.2027] en yeni dizileri güvenli ve hızlı şekilde sunar.",
+        "fileSize": 41399,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -235,7 +235,7 @@
         ],
         "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
         "apiVersion": 1,
-        "fileHash": "sha256-e3423283f8ad9ae3aad66912dc7d36ea7e358ea153bf2c8cb58243ecedebf57c",
+        "fileHash": "sha256-2a222cc71d7a4294c9a5b5e9af8fa4677766bf5d31e2ed0658f24eabcb6f223c",
         "kaynak": "feroxx"
     },
     {
@@ -663,14 +663,14 @@
     {
         "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/TLCtr.cs3",
         "status": 1,
-        "version": 19,
+        "version": 20,
         "name": "TLCtr[feroxx]",
         "internalName": "TLCtr[feroxx]",
         "authors": [
             "keyiflerolsun"
         ],
-        "description": "[25.12.2026] TLC tr",
-        "fileSize": 14282,
+        "description": "[02.01.2027] TLC tr",
+        "fileSize": 14302,
         "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
         "language": "tr",
         "tvTypes": [
@@ -678,7 +678,7 @@
         ],
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=%size%",
         "apiVersion": 1,
-        "fileHash": "sha256-824c09393361fbd6a4f680bb5ed0e4df3de5dc415505313f173bdd2816919b4d",
+        "fileHash": "sha256-a4ae003dd512ea5394c87e57f2155cf7bfa09b769e48b5103bf341c5fda96086",
         "kaynak": "feroxx"
     },
     {
